@@ -1,8 +1,6 @@
-# Collect7
+# Collect7 🧮
 
-**Play now: https://collect7-b4930.firebaseapp.com/**
-
-A party version of the push-your-luck card game **Flip 7**, built with React, Tailwind CSS and Firebase. One laptop or TV is the table and everyone plays from their phone. 2 to 12 players.
+A party version of a push-your-luck card game, built with React, Tailwind CSS and Firebase. One laptop or TV is the table and everyone plays from their phone. 2 to 12 players.
 
 ## How to play
 
