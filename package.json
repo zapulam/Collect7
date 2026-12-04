@@ -14,7 +14,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "canvas-confetti": "^1.9.4",
     "firebase": "^12.19.0",
-    "lucide-react": "^1.78.0",
+    "lucide-react": "^1.85.0",
     "qrcode.react": "^4.2.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
@@ -26,7 +26,7 @@
     "eslint-plugin-react": "^7.37.4",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.5.8",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "tailwindcss": "^4.1.11",
     "vite": "^6.4.6",
     "vitest": "^4.1.11"
