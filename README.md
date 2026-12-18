@@ -1,3 +1,5 @@
+![Collect7 banner with a fan of colorful number cards](docs/images/readme-banner.png)
+
 # Collect7 🧮
 
 A party version of a push-your-luck card game, built with React, Tailwind CSS and Firebase. One laptop or TV is the table and everyone plays from their phone. 2 to 12 players.
