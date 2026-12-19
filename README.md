@@ -24,7 +24,7 @@ The big screen shows every hand, and each phone shows only its own.
 
 ## Run it locally
 
-Needs Node.js 20 or higher.
+Needs Node.js 24.12 or later.
 
 ```bash
 git clone https://github.com/zapulam/Collect7.git
